@@ -1,174 +1,297 @@
-<!DOCTYPE HTML>
-<!--
-	Big Picture by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>fnOcansey</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Francis Narteh Ocansey</title>
+<meta name="claude:search" content="Personal website of a water resources engineer in Accra, Ghana. Opens on a relief map of a river basin with its rivers drawn in, then a temperature chart, articles, land cover work, a map gallery, an about section and contact links. A portfolio in deep teal, ochre and orange.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ing. Francis Narteh Ocansey, water resources engineer in Accra, Ghana. Climate data, flood modelling, water supply and mapping.">
+<meta property="og:title" content="Ing. Francis Narteh Ocansey, water resources engineer">
+<meta property="og:description" content="Climate data, flood modelling, water supply and mapping from Accra, Ghana.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fnocansey.github.io/">
+<meta property="og:image" content="https://fnocansey.github.io/images/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:Archivo;src:url(fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url(fonts/source-serif-italic.woff2) format("woff2");font-weight:200 900;font-style:italic;font-display:swap}
+/* Colours come from the Densu relief map (sea, lowland, ridge) and the site vest (orange) */
+:root{--deep:#06333a;--sea:#1f9180;--ridge:#f2c14e;--vest:#ff6a2b;--ink:#0a2a2f;--pale:#dcefe9}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:#fff;color:var(--ink);color-scheme:light;font:17px/1.55 Archivo,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}
+h1,h2{font-weight:750;font-stretch:112%;line-height:1.05;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,50px)}
+h3{font-size:19px;line-height:1.3;font-weight:700}
+p{max-width:66ch}
+a{color:inherit;text-underline-offset:.2em}
+a:focus-visible,button:focus-visible,video:focus-visible{outline:3px solid var(--vest);outline-offset:3px}
+img,video,svg{display:block;max-width:100%}
+.band{padding:clamp(52px,7vw,104px) max(5vw,20px,calc(50vw - 620px))}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;background:var(--ink);color:#fff;font-weight:650;text-decoration:none}
+.btn:hover{background:var(--sea)}
+.btn.line{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
 
-		<!-- Header -->
-			<header id="header">
-				<h1>fnOcansey</h1>
-				<nav>
-					<ul>
-						<li><a href="#intro">Home</a></li>
-						<li><a href="#one">What I Do</a></li>
-						<li><a href="#two">Who I Am</a></li>
-						<li><a href="#work">My Work</a></li>
-						<li><a href="#contact">Contact</a></li>
-					</ul>
-				</nav>
-			</header>
+<!-- ============ TOP OF PAGE ============ -->
+<style>
+.hero{position:relative;background:var(--deep);color:#fff;min-height:min(860px,100svh);display:flex;flex-direction:column;overflow:hidden}
+.hero nav{position:relative;z-index:2;display:flex;flex-wrap:wrap;gap:0 26px;padding:14px max(5vw,20px,calc(50vw - 620px))}
+.hero nav a{min-height:44px;display:flex;align-items:center;text-decoration:none;font-weight:600;font-size:16px}
+.hero nav a:hover{text-decoration:underline}
+.hello{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;justify-content:center;gap:24px;width:min(54%,700px);margin-left:max(5vw,20px,calc(50vw - 620px));padding:36px 0 72px}
+.hello h1{font-size:clamp(38px,4.9vw,70px)}
+.hello p{font-size:clamp(18px,1.6vw,21px);max-width:34ch;line-height:1.45}
+.hello .btn{background:var(--vest);color:#1c0a00}.hello .btn:hover{background:#ff8a57}
+.hello .btn.line{background:none;color:#fff}
+.map{position:absolute;right:0;top:0;height:100%;width:min(52vw,1000px)}
+.map svg{width:100%;height:100%}
+.map text{font:600 40px Archivo,Arial,sans-serif;fill:#fff;paint-order:stroke;stroke:#06333acc;stroke-width:9px;stroke-linejoin:round}
+.map .water{font:italic 500 62px "Source Serif 4",Georgia,serif}
+.map .riv path{fill:none;stroke:#fff;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;animation:flow 3.2s ease-out both}
+@keyframes flow{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.map small{position:absolute;right:16px;bottom:12px;font-size:13px;background:#06333acc;padding:3px 9px}
+@media(max-width:940px){
+ .hero nav{gap:0 22px}.hero{min-height:0}.hello{width:auto;margin-right:20px;padding:24px 0 36px}
+ .map{position:relative;width:100%;height:min(128vw,820px)}
+ .map text{font-size:64px;stroke-width:12px}.map .water{font-size:84px}.map small{right:auto;left:0;bottom:0}
 
-		<!-- Intro -->
-			<section id="intro" class="main style1 dark fullscreen">
-				<div class="content">
-					<header>
-						<h2>Welcome!</h2>
-					</header>
-					<p<h3>I'm a Water Resources Engineer and Geospatial Data Science Enthusiast </a><br />
-						<strong> Data | Water | Maps | Remote Sensing & more </strong></h3></p>
-					<footer>
-						<a href="#one" class="button style2 down">More</a>
-					</footer>
-				</div>
-			</section>
+}
+@media(max-width:430px){.hero nav{gap:0;justify-content:space-between}.hero nav a{font-size:15px}.hero .btn{padding-inline:16px}}
+</style>
+<style>
+/* New Year message: hides itself after 15 January 2027 */
+#newyear{background:var(--vest);color:#1c0a00;padding:14px max(5vw,20px,calc(50vw - 620px));font-size:17px;line-height:1.4}
+#newyear strong{font-size:21px;font-weight:800;font-stretch:112%;margin-right:10px}
+#newyear p{max-width:none}
+</style>
+<aside id="newyear"><p><strong>Happy New Year 2027!</strong> Wishing you and your family good health, peace and a safe year.</p></aside>
+<header class="hero" id="top">
+  <nav aria-label="Main"><a href="#climate">Climate</a><a href="#odaw">Odaw</a><a href="#maps">Maps</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <div class="hello">
+    <h1>Ing. Francis Narteh Ocansey</h1>
+    <p>I'm a water resources engineer and geospatial data science enthusiast in Accra, Ghana.</p>
+    <div class="row"><a class="btn" href="#climate">See my work</a><a class="btn line" href="#contact">Get in touch</a></div>
+  </div>
+  <div class="map">
+    <svg viewBox="0 0 2034 2854" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Relief map of the Densu basin, with its rivers running south to the sea">
+      <defs>
+        <linearGradient id="fl"><stop offset="0" stop-color="#06333a"/><stop offset=".3" stop-color="#06333a" stop-opacity="0"/></linearGradient>
+      </defs>
+      <image href="images/densu-relief.jpg" width="2034" height="2854" preserveAspectRatio="none"/>
+      <path fill="#06333a" fill-opacity=".74" fill-rule="evenodd" d="M-50-50H2100V2900H-50Z M1003,101 992,107 984,105 977,112 969,113 963,109 946,126 946,133 939,140 932,139 899,171 891,165 882,165 858,187 850,187 844,181 823,175 808,166 803,170 781,173 765,183 754,173 747,174 740,169 710,187 697,183 686,188 678,181 654,208 656,218 652,223 656,235 645,246 631,252 614,269 620,278 620,287 636,303 622,326 599,341 582,358 583,364 536,422 523,421 515,425 483,455 494,480 487,490 486,507 490,521 507,538 515,534 525,540 526,548 513,561 517,566 488,593 480,594 474,600 464,599 454,607 451,604 433,612 412,615 395,632 396,639 372,664 350,642 340,637 323,647 302,669 291,668 284,661 280,665 273,663 244,695 245,701 229,717 231,721 208,746 211,749 192,769 198,794 187,814 208,835 219,837 230,848 244,847 270,869 274,866 277,869 274,880 254,903 255,909 247,919 250,927 235,947 265,977 284,970 303,979 313,978 318,973 342,979 348,985 349,995 359,1012 358,1027 365,1035 362,1039 394,1073 404,1072 415,1082 422,1077 435,1087 448,1075 462,1090 459,1110 462,1136 454,1130 422,1162 428,1170 427,1181 423,1185 434,1197 431,1201 433,1214 420,1229 439,1251 435,1262 441,1268 442,1292 426,1308 431,1320 429,1344 432,1360 450,1380 448,1385 466,1403 471,1401 485,1412 498,1414 504,1410 511,1417 520,1438 511,1454 511,1462 501,1473 493,1475 489,1472 468,1493 458,1495 445,1490 407,1531 397,1555 439,1596 429,1615 432,1631 426,1640 415,1629 407,1628 380,1650 409,1675 409,1683 402,1690 386,1693 377,1688 363,1697 357,1697 350,1690 315,1722 320,1755 314,1761 310,1760 288,1782 298,1797 301,1816 391,1909 394,1927 384,1946 385,1959 414,1988 427,1996 452,2002 466,2014 460,2025 475,2040 475,2059 480,2069 478,2087 503,2112 510,2107 518,2107 525,2113 532,2107 538,2107 547,2117 546,2125 538,2132 531,2132 525,2126 519,2132 510,2132 487,2155 477,2160 457,2184 456,2195 464,2206 446,2225 440,2241 448,2253 442,2274 453,2291 420,2321 414,2347 424,2370 427,2398 422,2404 421,2427 412,2448 417,2457 409,2465 408,2509 428,2526 473,2487 482,2489 492,2479 501,2480 511,2470 544,2469 562,2461 585,2446 594,2445 613,2425 629,2417 648,2438 659,2428 669,2434 680,2432 688,2438 698,2433 708,2438 712,2447 731,2466 739,2459 746,2459 753,2466 753,2471 773,2491 768,2499 774,2506 769,2518 818,2572 830,2576 842,2568 851,2574 856,2573 904,2624 913,2625 920,2632 925,2628 943,2646 953,2647 975,2667 994,2652 1035,2700 1046,2692 1068,2697 1088,2677 1104,2672 1142,2637 1153,2631 1168,2632 1185,2615 1180,2604 1163,2587 1149,2588 1166,2571 1165,2549 1176,2537 1156,2517 1143,2524 1129,2516 1126,2501 1139,2486 1129,2472 1159,2437 1174,2435 1194,2424 1216,2403 1216,2393 1224,2385 1231,2383 1240,2388 1272,2357 1277,2315 1286,2298 1299,2285 1282,2266 1283,2253 1295,2240 1293,2218 1296,2211 1324,2182 1339,2185 1361,2160 1362,2130 1357,2120 1358,2110 1367,2096 1356,2084 1352,2071 1377,2043 1376,2028 1382,2023 1394,2025 1421,1995 1423,1985 1406,1967 1419,1953 1423,1920 1433,1899 1446,1910 1463,1893 1481,1869 1484,1855 1499,1840 1500,1828 1510,1815 1512,1806 1537,1773 1553,1741 1566,1728 1573,1696 1582,1680 1559,1654 1566,1635 1580,1645 1638,1588 1648,1572 1659,1564 1669,1563 1690,1542 1682,1533 1682,1515 1654,1487 1650,1487 1629,1466 1613,1471 1591,1454 1541,1503 1513,1484 1482,1512 1468,1508 1449,1527 1420,1542 1395,1565 1391,1565 1374,1544 1387,1501 1403,1479 1411,1450 1423,1441 1431,1443 1487,1380 1522,1349 1537,1331 1541,1306 1560,1280 1560,1275 1599,1242 1609,1240 1629,1220 1657,1168 1638,1146 1621,1147 1598,1129 1587,1126 1576,1115 1562,1117 1551,1114 1542,1106 1540,1097 1530,1084 1531,1071 1535,1061 1561,1035 1552,1021 1551,1009 1531,989 1523,987 1492,1004 1467,978 1457,980 1429,962 1438,941 1468,913 1470,906 1491,884 1496,870 1526,840 1528,805 1511,788 1503,792 1481,772 1470,767 1456,772 1441,767 1436,771 1427,763 1430,752 1455,729 1439,712 1444,706 1444,698 1477,667 1480,659 1503,636 1497,616 1499,611 1470,587 1460,589 1453,586 1430,563 1413,562 1404,553 1389,552 1383,541 1356,515 1355,505 1362,493 1345,476 1341,478 1326,471 1294,439 1293,430 1265,403 1256,382 1202,328 1197,313 1203,306 1203,300 1178,279 1186,257 1205,238 1203,223 1209,214 1206,183 1183,162 1167,169 1155,165 1142,148 1145,140 1126,121 1116,123 1109,117 1072,132 1049,112 1033,114 1022,105Z"/>
+      <path fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="5" d="M1003,101 992,107 984,105 977,112 969,113 963,109 946,126 946,133 939,140 932,139 899,171 891,165 882,165 858,187 850,187 844,181 823,175 808,166 803,170 781,173 765,183 754,173 747,174 740,169 710,187 697,183 686,188 678,181 654,208 656,218 652,223 656,235 645,246 631,252 614,269 620,278 620,287 636,303 622,326 599,341 582,358 583,364 536,422 523,421 515,425 483,455 494,480 487,490 486,507 490,521 507,538 515,534 525,540 526,548 513,561 517,566 488,593 480,594 474,600 464,599 454,607 451,604 433,612 412,615 395,632 396,639 372,664 350,642 340,637 323,647 302,669 291,668 284,661 280,665 273,663 244,695 245,701 229,717 231,721 208,746 211,749 192,769 198,794 187,814 208,835 219,837 230,848 244,847 270,869 274,866 277,869 274,880 254,903 255,909 247,919 250,927 235,947 265,977 284,970 303,979 313,978 318,973 342,979 348,985 349,995 359,1012 358,1027 365,1035 362,1039 394,1073 404,1072 415,1082 422,1077 435,1087 448,1075 462,1090 459,1110 462,1136 454,1130 422,1162 428,1170 427,1181 423,1185 434,1197 431,1201 433,1214 420,1229 439,1251 435,1262 441,1268 442,1292 426,1308 431,1320 429,1344 432,1360 450,1380 448,1385 466,1403 471,1401 485,1412 498,1414 504,1410 511,1417 520,1438 511,1454 511,1462 501,1473 493,1475 489,1472 468,1493 458,1495 445,1490 407,1531 397,1555 439,1596 429,1615 432,1631 426,1640 415,1629 407,1628 380,1650 409,1675 409,1683 402,1690 386,1693 377,1688 363,1697 357,1697 350,1690 315,1722 320,1755 314,1761 310,1760 288,1782 298,1797 301,1816 391,1909 394,1927 384,1946 385,1959 414,1988 427,1996 452,2002 466,2014 460,2025 475,2040 475,2059 480,2069 478,2087 503,2112 510,2107 518,2107 525,2113 532,2107 538,2107 547,2117 546,2125 538,2132 531,2132 525,2126 519,2132 510,2132 487,2155 477,2160 457,2184 456,2195 464,2206 446,2225 440,2241 448,2253 442,2274 453,2291 420,2321 414,2347 424,2370 427,2398 422,2404 421,2427 412,2448 417,2457 409,2465 408,2509 428,2526 473,2487 482,2489 492,2479 501,2480 511,2470 544,2469 562,2461 585,2446 594,2445 613,2425 629,2417 648,2438 659,2428 669,2434 680,2432 688,2438 698,2433 708,2438 712,2447 731,2466 739,2459 746,2459 753,2466 753,2471 773,2491 768,2499 774,2506 769,2518 818,2572 830,2576 842,2568 851,2574 856,2573 904,2624 913,2625 920,2632 925,2628 943,2646 953,2647 975,2667 994,2652 1035,2700 1046,2692 1068,2697 1088,2677 1104,2672 1142,2637 1153,2631 1168,2632 1185,2615 1180,2604 1163,2587 1149,2588 1166,2571 1165,2549 1176,2537 1156,2517 1143,2524 1129,2516 1126,2501 1139,2486 1129,2472 1159,2437 1174,2435 1194,2424 1216,2403 1216,2393 1224,2385 1231,2383 1240,2388 1272,2357 1277,2315 1286,2298 1299,2285 1282,2266 1283,2253 1295,2240 1293,2218 1296,2211 1324,2182 1339,2185 1361,2160 1362,2130 1357,2120 1358,2110 1367,2096 1356,2084 1352,2071 1377,2043 1376,2028 1382,2023 1394,2025 1421,1995 1423,1985 1406,1967 1419,1953 1423,1920 1433,1899 1446,1910 1463,1893 1481,1869 1484,1855 1499,1840 1500,1828 1510,1815 1512,1806 1537,1773 1553,1741 1566,1728 1573,1696 1582,1680 1559,1654 1566,1635 1580,1645 1638,1588 1648,1572 1659,1564 1669,1563 1690,1542 1682,1533 1682,1515 1654,1487 1650,1487 1629,1466 1613,1471 1591,1454 1541,1503 1513,1484 1482,1512 1468,1508 1449,1527 1420,1542 1395,1565 1391,1565 1374,1544 1387,1501 1403,1479 1411,1450 1423,1441 1431,1443 1487,1380 1522,1349 1537,1331 1541,1306 1560,1280 1560,1275 1599,1242 1609,1240 1629,1220 1657,1168 1638,1146 1621,1147 1598,1129 1587,1126 1576,1115 1562,1117 1551,1114 1542,1106 1540,1097 1530,1084 1531,1071 1535,1061 1561,1035 1552,1021 1551,1009 1531,989 1523,987 1492,1004 1467,978 1457,980 1429,962 1438,941 1468,913 1470,906 1491,884 1496,870 1526,840 1528,805 1511,788 1503,792 1481,772 1470,767 1456,772 1441,767 1436,771 1427,763 1430,752 1455,729 1439,712 1444,706 1444,698 1477,667 1480,659 1503,636 1497,616 1499,611 1470,587 1460,589 1453,586 1430,563 1413,562 1404,553 1389,552 1383,541 1356,515 1355,505 1362,493 1345,476 1341,478 1326,471 1294,439 1293,430 1265,403 1256,382 1202,328 1197,313 1203,306 1203,300 1178,279 1186,257 1205,238 1203,223 1209,214 1206,183 1183,162 1167,169 1155,165 1142,148 1145,140 1126,121 1116,123 1109,117 1072,132 1049,112 1033,114 1022,105Z"/>
+      <rect class="fade" x="-10" width="2054" height="2854" fill="url(#fl)"/>
+      <g class="riv"><path pathLength="1" stroke-width="16" d="M500,786 514,779 530,765 538,753 550,745 567,743 580,734 602,707 630,710 639,702 649,702 674,725 684,725 693,720 707,721 718,715 736,719 748,711 779,670 799,662 818,644 819,636 812,625 814,618 834,609 844,600 856,601 897,639 922,641 950,621 969,613 987,619 994,625 1015,629 1023,656 1039,664 1054,664 1073,677 1108,677 1119,686 1131,706 1140,711 1160,710 1180,732 1193,766 1205,777 1213,777 1222,784 1231,799 1263,828 1266,837 1263,854 1269,862 1264,871 1267,924 1342,980 1351,989 1353,1000 1363,1011 1361,1025 1367,1033 1369,1044 1318,1122 1315,1137 1300,1157 1299,1172 1289,1188 1289,1194 1260,1221 1254,1237 1244,1248 1243,1257 1234,1261 1220,1275 1201,1309 1203,1321 1194,1330 1183,1352 1169,1362 1157,1360 1146,1371 1138,1373 1122,1386 1122,1395 1116,1409 1124,1431 1133,1441 1133,1463 1112,1489 1115,1496 1095,1527 1091,1577 1083,1588 1080,1600 1088,1608 1084,1623 1085,1640 1068,1672 1070,1685 1064,1693 1063,1702 1047,1719 1043,1736 1009,1778 993,1815 978,1836 974,1861 963,1887 938,1916 939,1925 954,1943 955,1962 928,1987 913,1992 902,2004 908,2020 915,2028 918,2043 909,2063 895,2080 899,2106 907,2121 920,2134 949,2152 962,2145 984,2146 1007,2176 1007,2181 1021,2194 1029,2197 1037,2194 1042,2199 1060,2233 1061,2285 1054,2294 1054,2306 1023,2336 1019,2350 1025,2361 1024,2386 1032,2413 1032,2447 1038,2458 1091,2512 1088,2527 1146,2588 1166,2586 1177,2595 1185,2612 1185,2643"/><path pathLength="1" stroke-width="11" d="M445,952 443,964 435,975 436,999 433,1006 442,1015 447,1029 442,1053 450,1062 457,1079 459,1132 487,1164 488,1183 477,1201 472,1226 480,1236 494,1240 508,1249 526,1249 555,1258 576,1256 587,1263 591,1263 599,1255 615,1252 626,1255 634,1262 657,1264 677,1279 691,1276 728,1283 734,1289 748,1284 753,1289 785,1290 793,1284 808,1282 820,1273 829,1273 841,1263 848,1263 869,1249 881,1257 894,1257 914,1276 920,1277 927,1273 950,1277 969,1257 988,1249 1002,1253 1044,1293 1052,1290 1090,1322 1098,1338 1097,1351 1123,1384"/><path pathLength="1" stroke-width="11" d="M1603,1557 1592,1570 1585,1590 1573,1610 1565,1640 1556,1653 1555,1660 1529,1682 1528,1690 1507,1710 1503,1720 1477,1748 1485,1779 1485,1793 1467,1821 1467,1830 1444,1852 1442,1860 1433,1870 1435,1891 1424,1911 1419,1955 1402,1970 1392,1972 1372,1986 1356,1990 1328,2018 1327,2024 1336,2034 1338,2052 1324,2067 1323,2076 1298,2104 1291,2119 1291,2128 1273,2160 1272,2173 1236,2202 1229,2204 1201,2234 1184,2246 1177,2262 1178,2277 1165,2293 1150,2300 1133,2317 1123,2318 1095,2342 1094,2352 1074,2377 1044,2405 1030,2408"/><path pathLength="1" stroke-width="10" d="M512,2470 545,2469 586,2446 598,2444 629,2416 669,2370 704,2346 735,2371 762,2372 777,2358 784,2358 806,2375 808,2383 816,2392 814,2409 825,2425 827,2441 841,2456 845,2467 878,2510 875,2522 903,2547 901,2558 916,2570 977,2570 1017,2531 1077,2531 1088,2527"/><path pathLength="1" stroke-width="10" d="M387,1806 396,1800 414,1799 418,1796 449,1799 469,1782 487,1777 504,1760 558,1748 566,1751 599,1780 630,1791 660,1819 674,1824 692,1841 694,1854 715,1876 720,1888 743,1912 754,1916 757,1930 783,1956 791,1968 790,1982 805,1991 895,2081"/><path pathLength="1" stroke-width="10" d="M1280,1702 1273,1709 1264,1729 1239,1754 1209,1759 1192,1753 1179,1763 1171,1780 1173,1791 1161,1820 1144,1840 1132,1865 1135,1870 1133,1886 1105,1919 1106,1928 1114,1938 1119,1953 1116,1961 1085,1995 1068,2000 1056,2018 1055,2036 1059,2054 1038,2078 1047,2096 1045,2109 1054,2118 1054,2139 1048,2150 1055,2159 1044,2173 1044,2180 1039,2185 1037,2194"/><path pathLength="1" stroke-width="9" d="M993,301 993,310 963,340 948,365 934,373 932,404 937,425 921,444 927,461 919,469 921,510 934,528 932,559 937,565 936,578 947,583 967,603 969,613"/><path pathLength="1" stroke-width="9" d="M818,945 817,967 824,986 826,1019 848,1041 859,1057 861,1078 887,1104 889,1110 884,1124 855,1154 851,1164 853,1175 863,1187 860,1212 867,1227 869,1249"/><path pathLength="1" stroke-width="9" d="M1521,1210 1525,1218 1517,1226 1518,1235 1512,1247 1484,1264 1464,1281 1458,1278 1414,1279 1409,1276 1386,1276 1372,1271 1356,1273 1352,1277 1305,1275 1300,1270 1275,1267 1269,1271 1243,1257"/><path pathLength="1" stroke-width="9" d="M498,1915 505,1919 537,1919 562,1927 598,1930 606,1937 633,1938 651,1943 676,1967 692,1963 703,1954 721,1955 740,1965 765,1989 790,1982"/><path pathLength="1" stroke-width="9" d="M1024,993 1030,1003 1031,1015 1026,1032 1023,1065 1017,1072 1015,1114 1007,1123 1002,1139 997,1144 996,1149 1002,1155 1000,1171 992,1179 985,1195 988,1199 984,1212 988,1249"/><path pathLength="1" stroke-width="9" d="M1182,487 1161,509 1160,515 1161,548 1156,564 1159,594 1181,616 1179,678 1166,693 1160,710"/><path pathLength="1" stroke-width="9" d="M1309,1477 1297,1483 1287,1483 1237,1525 1211,1531 1178,1556 1159,1563 1138,1583 1130,1582 1100,1607 1088,1609"/><path pathLength="1" stroke-width="8" d="M907,1426 914,1431 925,1431 941,1441 952,1441 968,1430 978,1434 988,1433 1011,1412 1024,1415 1045,1414 1056,1419 1084,1419 1100,1408 1116,1409"/><path pathLength="1" stroke-width="8" d="M1148,1165 1163,1184 1164,1196 1184,1218 1183,1234 1175,1243 1174,1260 1150,1279 1120,1291 1096,1314 1091,1323"/><path pathLength="1" stroke-width="8" d="M795,1781 770,1802 756,1821 755,1830 761,1837 762,1848 759,1865 765,1877 753,1915"/><path pathLength="1" stroke-width="8" d="M809,490 813,496 833,504 854,528 868,534 917,583 929,583 936,578"/><path pathLength="1" stroke-width="8" d="M1338,774 1330,781 1320,778 1291,804 1287,828 1266,839"/><path pathLength="1" stroke-width="8" d="M999,1605 1017,1606 1027,1601 1069,1597 1080,1600"/><path pathLength="1" stroke-width="8" d="M498,1687 513,1697 530,1702 544,1715 556,1735 558,1748"/><path pathLength="1" stroke-width="8" d="M625,1691 578,1732 567,1752"/><path pathLength="1" stroke-width="8" d="M917,307 923,348 935,372"/><path pathLength="1" stroke-width="8" d="M381,992 393,1003 406,998 416,1007 433,1006"/></g>
+      <g fill="#ff6a2b" stroke="#fff" stroke-width="6"><circle cx="725" cy="919" r="15"/><circle cx="1087" cy="1697" r="15"/><circle cx="600" cy="1758" r="15"/><circle cx="1673" cy="1580" r="15"/><circle cx="1142" cy="2506" r="15"/></g>
+      <text x="750" y="905">Suhum</text><text x="1112" y="1684">Nsawam</text><text x="625" y="1745">Adaiso</text><text x="1700" y="1570">Aburi</text><text x="1172" y="2520">Weija</text>
+      <text class="water" x="1330" y="1130">Densu</text>
+      <text class="water" x="1400" y="2690">Gulf of Guinea</text>
+    </svg>
+    <small>Densu basin, from my own map</small>
+  </div>
+</header>
 
-		<!-- One -->
-			<section id="one" class="main style2 right dark fullscreen">
-				<div class="content box style2">
-					<header>
-						<h2>What I Do</h2>
-					</header>
-				<p> Data Science & Geospatial Analysis </a><br />
-					Environmental Modelling & Impact Assessment </a><br />
-				    Water Resources Engineering</p>
-				</div>
-				<a href="#two" class="button style2 down anchored">Next</a>
-			</section>
+<!-- ============ SKILLS ============ -->
+<style>
+#skills{background:var(--pale)}
+.do{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 32px;margin-top:32px}
+.do>div{border-top:4px solid var(--sea);padding-top:14px;display:flex;flex-direction:column}
+.do ul{list-style:none;margin:8px 0 16px;padding:0;font-size:16px}
+.do li{padding:5px 0}
+.do p{font-size:15px}
+@media(max-width:1000px){.do{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.do{grid-template-columns:1fr;gap:24px}.do ul{margin-bottom:8px}}
+</style>
+<section class="band" id="skills">
+  <h2>Skills</h2>
+  <div class="do">
+    <div><h3>Water resources engineering</h3><ul><li>Water supply systems</li><li>Hydrogeology (boreholes)</li><li>Dams and irrigation</li><li>Urban drainage and SuDS</li><li>Contract administration (FIDIC)</li><li>Construction supervision</li></ul></div>
+    <div><h3>Hydrology and flood modelling</h3><ul><li>2D hydrodynamic modelling</li><li>Rainfall–runoff modelling</li><li>Design storms and scenario analysis</li><li>Calibration and uncertainty analysis</li><li>Flood exposure and impact assessment</li></ul><p><strong>Tools:</strong> LISEM, HEC-RAS</p></div>
+    <div><h3>GIS and remote sensing</h3><ul><li>Catchment delineation</li><li>Digital terrain analysis</li><li>Land cover classification</li><li>Change detection</li><li>Flood and risk mapping</li></ul><p><strong>Tools:</strong> QGIS, ArcGIS, Optical and SAR imagery, Machine learning</p></div>
+    <div><h3>Climate data analysis</h3><ul><li>Quality control and gap correction</li><li>Climatology</li><li>Trend analysis</li><li>Data validation</li><li>Data visualisation</li></ul><p><strong>Tools:</strong> Python (pandas, Matplotlib), Anaconda, Jupyter, GitHub</p></div>
+  </div>
+</section>
 
-		<!-- Two -->
-			<section id="two" class="main style2 left dark fullscreen">
-				<div class="content box style2">
-					<header>
-						<h2>Who I Am</h2>
-					</header>
-					<p><h3>Ing. Francis Narteh Ocansey<br />
-						 Accra, Ghana</h3>
-					     Freelance Consultant
-					</p>
+<!-- ============ CLIMATE ============ -->
+<style>
+#climate{background:var(--ridge)}
+.lead{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:20px 56px;align-items:end}
+.lead .row{margin-top:22px}
+#climate .btn.line:hover,#climate .btn:hover{background:#fff;color:var(--ink)}
+figure{margin:0}
+#climate figure{margin-top:44px}
+figcaption{font-size:15px}
+#bars{width:100%;height:clamp(270px,34vw,400px);margin-top:10px}
+#bars text{font:600 14px Archivo,Arial,sans-serif;fill:var(--ink)}
+.src{margin-top:10px;font-size:14px;max-width:none}
+.arts{list-style:none;padding:0;margin:20px 0 0;border-top:2px solid var(--ink)}
+.arts li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 28px;align-items:center;border-bottom:2px solid var(--ink);padding:18px 0}
+.arts p{font-size:16px}
+.arts .soon{font-weight:650;font-size:15px}
+.arts a{font-weight:650;min-height:44px;display:inline-flex;align-items:center}
+@media(max-width:760px){.lead{grid-template-columns:1fr}.arts li{grid-template-columns:1fr}}
+</style>
+<section class="band" id="climate">
+  <div class="lead">
+    <h2>Is Ghana getting hotter?</h2>
+    <div>
+      <p>I checked 50 years of weather station readings against the averages published by the Ghana Meteorological Agency (GMet). Both show Ghana getting warmer. GMet's figures rise by about 0.27&nbsp;°C per decade since 1991, and their warmest year is 2024.</p>
+      <div class="row"><a class="btn" href="https://fnocansey.github.io/ghana-temperature-climatology/">Open the map</a><a class="btn line" href="https://github.com/fnOcansey/ghana-temperature-climatology">Code and data</a></div>
+    </div>
+  </div>
+  <figure>
+    <figcaption><strong>Each year against the 1991–2020 average</strong>, Ghana mean temperature, °C</figcaption>
+    <svg id="bars" role="img" aria-label="Bar chart of Ghana yearly mean temperature against the 1991 to 2020 average. Most years before 2001 are cooler than average. Every year since 2015 is warmer, and 2024 is the warmest."></svg>
+    <p class="src">Data: GMet yearly averages, 1991–2025. <a href="images/noaa-gmet.jpg" data-full="Yearly mean temperature in Ghana, NOAA stations and GMet">Compare with the weather stations, 1973–2024</a></p>
+  </figure>
 
-					<p>MSc Water Resources - Lund University, Sweden<br />
-						MBA - BTH, Sweden<br />
-						HND Civil Engineering - TTU, Ghana<br />
+  <h3 style="margin-top:56px;font-size:24px" id="articles">Articles</h3>
+  <ul class="arts">
+    <li><div><h3>Managing Africa's urban flooding challenges from the bottom up: a view from Ghana</h3><p>2022. Why Accra floods, and what better planning and land reform could do about it.</p></div><a href="https://fnocansey.medium.com/managing-africas-urban-flooding-challenges-from-the-bottom-up-a-view-from-ghana-cbf687dce38e">Read on Medium</a></li>
+    <li><div><h3>Ghana's temperature plateaus at 28&nbsp;°C</h3><p>2021. Written from my first look at the station data. The work above replaces its figures.</p></div><a href="https://fnocansey.medium.com/ghanas-temperature-plateaus-at-28oc-edcc6ee1049a">Read on Medium</a></li>
+    <li><div><h3>Climate data analysis with Pandas and Matplotlib</h3><p>2021. Its 1983 result rested on only six readings, and the work above replaces it.</p></div><a href="https://towardsdatascience.com/climate-data-analysis-with-pandas-and-matplotlib-ca75f18a0587/">Read on Towards Data Science</a></li>
+  </ul>
+</section>
 
-					<p>This is me by a section of the famous precambrian greenstone belt of Obuasi, the gold rocks, oozing out spring water. Photo taken during a water resource site assessment for the global gold giant AGAG Ltd.</a><br />
-					Often times this is what engages me as a consultant in water resources for the past 20 years. I've now upscaled to geospatial tools and Python programming language (Data Science) to give enhanced and diverse service to Clients.</a><br />
-					
-					GIS and programming experience:<br /> 
-					ArcGIS Desktop - 15 years, QGIS - 5 years<br />
-					 Python - beginner. 
-					</p>
-				</div>
-				<a href="#work" class="button style2 down anchored">Next</a>
-			</section>
+<!-- ============ ODAW ============ -->
+<style>
+#odaw{background:var(--deep);color:#fff}
+#odaw video{width:100%;aspect-ratio:16/9;background:#fff;margin-top:32px}
+#odaw .vid{margin-bottom:clamp(48px,6vw,80px)}
+#odaw .vid figcaption{margin-top:12px}
+.cover{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px 56px;align-items:center}
+.cover>a{display:block;background:#fcfcfa}
+.cover p{margin-top:18px}
+.share{list-style:none;padding:0;margin:28px 0 0}
+.share li{padding:12px 0}
+.share span+span{white-space:nowrap}
+.share div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 16px;font-weight:650}
+.share i{display:block;height:12px;margin-top:6px}
+.share .then{opacity:.5}
+@media(max-width:940px){.cover{grid-template-columns:1fr}}
+</style>
+<section class="band" id="odaw">
+  <div class="cover">
+    <div>
+      <h2>Land cover in the Odaw basin, Accra</h2>
+      <p>Shares of the basin on 4 January 2015 and 26 January 2026, mapped from Landsat images.</p>
+      <ul class="share">
+        <li><div><span>Urban and hard surfaces</span><span>64.0% to 69.9%</span></div><i class="then" style="width:64%;background:#e2705f"></i><i style="width:69.9%;background:#e2705f"></i></li>
+        <li><div><span>Vegetation</span><span>30.8% to 27.2%</span></div><i class="then" style="width:30.8%;background:#5dbb5a"></i><i style="width:27.2%;background:#5dbb5a"></i></li>
+        <li><div><span>Bare ground</span><span>5.2% to 2.8%</span></div><i class="then" style="width:5.2%;background:var(--ridge)"></i><i style="width:2.8%;background:var(--ridge)"></i></li>
+      </ul>
+      <p class="src">Faded bars are 2015. The classification has not been independently checked.</p>
+    </div>
+    <a href="images/odaw-land-cover.png" data-full="Odaw basin land cover, 2015 and 2026"><img src="images/odaw-land-cover.png" alt="Two land cover maps of the Odaw basin, 2015 and 2026, showing urban land spreading north toward the Aburi ridge" loading="lazy"></a>
+  </div>
+</section>
 
-		<!-- Work -->
-			<section id="work" class="main style3 primary">
-				<div class="content">
-					<header>
-						<h2>My Work</h2>
-						<p>Environmental Modelling - GIS & Remote Sensing<br> Project Management, Water Supply, Drainage, Construction Supervision<br>
-						   Data Science & Analysis, Python.
-						</p>
-					</header>
+<!-- ============ MAPS ============ -->
+<style>
+.maps{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,4fr) minmax(0,4fr);gap:28px;margin-top:36px}
+.maps figure{display:flex;flex-direction:column}
+.maps .tall{grid-row:span 2}
+.maps a{flex:1;display:grid;place-items:center;background:#eef6f3;padding:14px;text-decoration:none}
+.maps a:hover{background:var(--ridge)}
+.maps img{width:100%;height:230px;object-fit:contain;mix-blend-mode:multiply}
+.maps .tall a{padding:0;overflow:hidden}.maps .tall img{height:100%;max-height:680px;object-fit:cover;mix-blend-mode:normal}
+.maps .wide{grid-column:span 2}
+.maps figcaption{margin-top:12px;min-height:50px}.maps .tall figcaption,.maps .wide figcaption{min-height:0}
+@media(max-width:860px){.maps{grid-template-columns:1fr 1fr}.maps .tall{grid-row:auto;grid-column:span 2}.maps .tall img{max-height:none}}
+@media(max-width:520px){.maps{grid-template-columns:1fr}.maps .tall,.maps .wide{grid-column:auto}.maps img{height:auto}}
+dialog{border:0;padding:0;background:#fff;max-width:96vw;max-height:94vh;color:var(--ink)}
+dialog::backdrop{background:#021a1ee6}
+dialog img{max-width:96vw;max-height:calc(94vh - 60px);margin:auto}
+dialog div{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:6px 6px 6px 16px;font-weight:650}
+dialog button{font:inherit;min-height:46px;padding:0 20px;border:0;background:var(--ink);color:#fff;cursor:pointer}
+</style>
+<section class="band" id="maps">
+  <h2>Maps and charts</h2>
+  <div class="maps">
+    <figure class="tall"><a href="images/densu-basin.jpg" data-full="Densu basin and tributaries"><img src="images/densu-basin.jpg" alt="Relief map of the Densu basin with its tributaries and towns" loading="lazy"></a><figcaption><h3>Densu basin and tributaries</h3>Elevation from SRTM</figcaption></figure>
+    <figure class="wide"><a href="images/hydrogeology.jpg" data-full="Hydrogeology, Central and Western Region"><img src="images/hydrogeology.jpg" alt="Map of geology, borehole yield and water quality in the Central and Western Regions" loading="lazy"></a><figcaption><h3>Hydrogeology, Central and Western Region</h3></figcaption></figure>
+    <figure><a href="images/monthly-mean.jpg" data-full="Monthly mean temperature, Ghana"><img src="images/monthly-mean.jpg" alt="Line chart of monthly mean temperature in Ghana, highest in March and lowest in August" loading="lazy"></a><figcaption><h3>Monthly mean temperature, Ghana</h3>From my 2021 article</figcaption></figure>
+    <figure><a href="images/rainfall-trends.png" data-full="Rainfall trends in Ghana, 1961 to 2015"><img src="images/rainfall-trends.png" alt="Yearly rainfall in four climate zones of Ghana from 1961 to 2015, as a share of normal. The 1960s were wet and 1983 was the driest year in every zone" loading="lazy"></a><figcaption><h3>Rainfall trends, Ghana, 1961–2015</h3>Data: Steve Ampofo, from GMet readings</figcaption></figure>
+  </div>
+</section>
 
-					<!-- Gallery  -->
-						<div class="gallery">
-							<article class="from-left">
-						<p>	<a href="images/fulls/01.jpg"class="image fit"><img src="images/thumbs/01.jpg" title="Yearly Mean Temperatures, Ghana" alt="" /></a>
-							</article></p>
+<!-- ============ ABOUT ============ -->
+<style>
+#about{background:var(--pale);display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+#about img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:52% 30%}
+#about .txt{display:grid;gap:20px}
+#about ul{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+#about li{padding:10px 0;border-bottom:1px solid #0a2a2f55}
+#about figcaption{font-size:14px;line-height:1.45;margin-top:12px}
+@media(max-width:760px){#about{grid-template-columns:1fr}#about figure{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:end;max-width:420px}#about figcaption{margin:0}}
+</style>
+<section class="band" id="about">
+  <figure><img src="images/portrait.jpg" alt="Francis Narteh Ocansey in a white hard hat and orange vest, in front of a wet rock face" loading="lazy"><figcaption>Photo: by a section of the famous Precambrian greenstone belt of Obuasi, the gold rocks, oozing out spring water, during a water resources site assessment for AGAG Ltd.</figcaption></figure>
+  <div class="txt">
+    <h2>Who I am</h2>
+    <p>I have worked in the design and construction supervision of water supply from groundwater and surface water, and of dams, irrigation and drainage, since 2002. I now add GIS, flood models and Python to that work, and share what I find about Ghana's climate and floods.</p>
+    <ul>
+      <li>Member, Ghana Institution of Engineering</li>
+      <li>MSc Water Resources, Lund University, Sweden</li>
+      <li>MBA, BTH, Sweden</li>
+      <li>HND Civil Engineering, TTU, Ghana</li>
+    </ul>
+  </div>
+</section>
 
-						<p>	<article class="from-right">
-								<a href="images/fulls/02.jpg" class="image fit"><img src="images/thumbs/02.jpg" title="Monthly Mean Temperature, Ghana" alt="" /></a>
-							</article></p>
-							<article class="from-left">
-						<p>		<a href="images/fulls/03.jpg" class="image fit"><img src="images/thumbs/03.jpg" title="Dam Sites in Transition Zone, 1V1D " alt="" /></a>
-							</article></p>
-						<p>	<article class="from-right">
-								<a href="images/fulls/04.jpg" class="image fit"><img src="images/thumbs/04.jpg" title="Hydrogeology, Central & Western Region" alt="" /></a>
-							</article></p>
-							<article class="from-left">
-						<p>		<a href="images/fulls/05.jpg" class="image fit"><img src="images/thumbs/05.jpg" title="Landcover Changes in Odaw Basin, Accra" alt="" /></a>
-							</article></p>
-							<article class="from-right">
-								<a href="images/fulls/06.jpg" class="image fit"><img src="images/thumbs/06.jpg" title="Obuasi Drainage Basin Modelling" alt="" /></a>
-							</article>
-						</div>
+<!-- ============ CONTACT ============ -->
+<style>
+#contact{position:relative;background:linear-gradient(90deg,#06333af5 25%,#06333a66),url(images/waterfall.jpg) 50% 45%/cover;color:#fff;display:grid;gap:22px;justify-items:start}
+#contact .mail{font-size:clamp(22px,3.4vw,38px);font-weight:700;overflow-wrap:anywhere}
+#contact .row a{min-height:44px;display:inline-flex;align-items:center;font-weight:600;margin-right:14px}
+#contact small{font-size:14px;margin-top:28px}
+</style>
+<footer class="band" id="contact">
+  <h2>Get in touch</h2>
+  <p>Questions, comments and corrections are welcome.</p>
+  <a class="mail" href="mailto:fnocansey@gmail.com">fnocansey@gmail.com</a>
+  <div class="row"><a href="https://www.linkedin.com/in/ing-narteh-f-ocansey-b8ab21a2/">LinkedIn</a><a href="https://github.com/fnOcansey">GitHub</a><a href="https://fnocansey.medium.com/">Medium</a><a href="https://twitter.com/fnocansey">X (Twitter)</a><a href="https://www.instagram.com/fnocansey/">Instagram</a></div>
+  <small>© fnOcansey, 2027</small>
+</footer>
 
-				</div>
-			</section>
+<dialog id="big" aria-label="Larger picture"><div><span></span><button type="button">Close</button></div><img alt=""></dialog>
 
-		<!-- Contact -->
-			<section id="contact" class="main style3 secondary">
-				<div class="content">
-					<header>
-						<h2>Get in Touch.</h2>
-						<p>email: fnocansey@gmail.com.</p>
-						<p>phone: +233 204037710</p>
-					</header>
-					<div class="box">
-						<form method="post" action="#">
-							<div class="fields">
-								<div class="field half"><input type="text" name="name" placeholder="Name" /></div>
-								<div class="field half"><input type="email" name="email" placeholder="Email" /></div>
-								<div class="field"><textarea name="message" placeholder="Message" rows="6"></textarea></div>
-							</div>
-							<ul class="actions special">
-								<li><input type="submit" value="Send Message" /></li>
-							</ul>
-						</form>
-					</div>
-				</div>
-			</section>
+<script>
+{
+if(new Date()>new Date(2027,0,16)) document.getElementById('newyear').remove();
 
-		<!-- Footer -->
-			<footer id="footer">
+/* Temperature chart: GMet yearly averages from 1991 */
+const T=[27.04,26.99,27.16,27.12,27.42,27.25,27.29,27.93,27.24,27.30,27.50,27.48,27.60,27.49,27.59,27.67,27.48,27.44,27.60,27.95,27.51,27.28,27.51,27.50,27.76,28.10,27.89,27.86,28.03,27.92,27.96,27.56,28.02,28.47,28.18];
+const base=T.slice(0,30).reduce((a,b)=>a+b)/30, svg=document.getElementById('bars');
+const draw=()=>{
+  const w=svg.clientWidth,h=svg.clientHeight,l=44,top=30,bot=26,lo=-.6,hi=1;
+  const y=v=>top+(hi-v)/(hi-lo)*(h-top-bot), s=(w-l)/T.length;
+  svg.setAttribute('viewBox',`0 0 ${w} ${h}`);
+  svg.innerHTML=[-.5,0,.5,1].map(v=>`<line x1="${l}" x2="${w}" y1="${y(v)}" y2="${y(v)}" stroke="#0a2a2f" stroke-opacity="${v?.22:1}" stroke-width="${v?1:2}"/><text x="${l-8}" y="${y(v)+5}" text-anchor="end">${v>0?'+':v<0?'−':''}${Math.abs(v)}</text>`).join('')
+   +T.map((t,i)=>{const d=t-base,a=y(Math.max(d,0)),b=y(Math.min(d,0));return `<rect x="${l+i*s+s*.12}" y="${a}" width="${s*.76}" height="${Math.max(b-a,1)}" fill="${d<0?'#1f7f86':'#d43a0a'}"><title>${1991+i}: ${t.toFixed(2)} °C</title></rect>`}).join('')
+   +[1991,2000,2010,2020].map(k=>`<text x="${l+(k-1991+.5)*s}" y="${h-4}" text-anchor="${k===1991?'start':'middle'}">${k}</text>`).join('')
+   +`<text x="${l+32.7*s}" y="${y(28.47-base)+12}" text-anchor="end">2024: 28.47 °C</text>`;
+};
+const ro=new ResizeObserver(draw); ro.observe(svg);
 
-				<!-- Icons -->
-					<ul class="icons">
-						<li><a href="https://twitter.com/fnocansey" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-						<li><a href="https://github.com/fnOcansey" class="icon brands fa-github"><span class="label">Github</span></a></li>
-						<li><a href="https://www.instagram.com/fnocansey/" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-						<li><a href="https://www.linkedin.com/in/ing-narteh-f-ocansey-b8ab21a2/" class="icon brands fa-linkedin"><span class="label">LinkedIn</span></a></li>
-						<li><a href="#" class="icon brands fa-dribbble"><span class="label">Dribbble</span></a></li>
-						<li><a href="#" class="icon brands fa-pinterest"><span class="label">Pinterest</span></a></li>
-					</ul>
-
-				<!-- Menu -->
-					<ul class="menu">
-						<li>&copy; fnOcansey, 2021</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li>
-					</ul>
-
-			</footer>
-
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.poptrox.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-
-	</body>
+/* Open pictures larger */
+const big=document.getElementById('big');
+document.addEventListener('click',e=>{
+  const a=e.target.closest('a[data-full]'); if(!a) return;
+  e.preventDefault();
+  big.querySelector('span').textContent=a.dataset.full;
+  Object.assign(big.querySelector('img'),{src:a.getAttribute('href'),alt:a.dataset.full});
+  big.showModal();
+});
+big.addEventListener('click',e=>{ if(e.target===big||e.target.closest('button')) big.close(); });
+}
+</script>
+</body>
 </html>
