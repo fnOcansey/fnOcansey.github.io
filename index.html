@@ -204,8 +204,9 @@ figcaption{font-size:15px}
 .maps .tall a{padding:0;overflow:hidden}.maps .tall img{height:100%;max-height:680px;object-fit:cover;mix-blend-mode:normal}
 .maps .wide{grid-column:span 2}
 .maps figcaption{margin-top:12px;min-height:50px}.maps .tall figcaption,.maps .wide figcaption{min-height:0}
-@media(max-width:860px){.maps{grid-template-columns:1fr 1fr}.maps .tall{grid-row:auto;grid-column:span 2}.maps .tall img{max-height:none}}
-@media(max-width:520px){.maps{grid-template-columns:1fr}.maps .tall,.maps .wide{grid-column:auto}.maps img{height:auto}}
+.maps.six .tall{grid-row:span 3}.maps.six .tall img{max-height:none}.maps.six .soil{grid-column:span 2}
+@media(max-width:860px){.maps.six .tall{grid-row:auto}.maps{grid-template-columns:1fr 1fr}.maps .tall{grid-row:auto;grid-column:span 2}.maps .tall img{max-height:none}}
+@media(max-width:520px){.maps.six .soil{grid-column:auto}.maps{grid-template-columns:1fr}.maps .tall,.maps .wide{grid-column:auto}.maps img{height:auto}}
 dialog{border:0;padding:0;background:#fff;max-width:96vw;max-height:94vh;color:var(--ink)}
 dialog::backdrop{background:#021a1ee6}
 dialog img{max-width:96vw;max-height:calc(94vh - 60px);margin:auto}
@@ -216,9 +217,10 @@ dialog button{font:inherit;min-height:46px;padding:0 20px;border:0;background:va
   <h2>Maps and charts</h2>
   <div class="maps">
     <figure class="tall"><a href="images/densu-basin.jpg" data-full="Densu basin and tributaries"><img src="images/densu-basin.jpg" alt="Relief map of the Densu basin with its tributaries and towns" loading="lazy"></a><figcaption><h3>Densu basin and tributaries</h3>Elevation from SRTM</figcaption></figure>
-    <figure class="wide"><a href="images/hydrogeology.jpg" data-full="Hydrogeology, Central and Western Region"><img src="images/hydrogeology.jpg" alt="Map of geology, borehole yield and water quality in the Central and Western Regions" loading="lazy"></a><figcaption><h3>Hydrogeology, Central and Western Region</h3></figcaption></figure>
+    <figure><a href="images/hydrogeology.jpg" data-full="Hydrogeology, Central and Western Region"><img src="images/hydrogeology.jpg" alt="Map of geology, borehole yield and water quality in the Central and Western Regions" loading="lazy"></a><figcaption><h3>Hydrogeology, Central and Western Region</h3></figcaption></figure>
     <figure><a href="images/monthly-mean.jpg" data-full="Monthly mean temperature, Ghana"><img src="images/monthly-mean.jpg" alt="Line chart of monthly mean temperature in Ghana, highest in March and lowest in August" loading="lazy"></a><figcaption><h3>Monthly mean temperature, Ghana</h3>From my 2021 article</figcaption></figure>
     <figure><a href="images/rainfall-trends.png" data-full="Rainfall trends in Ghana, 1961 to 2015"><img src="images/rainfall-trends.png" alt="Yearly rainfall in four climate zones of Ghana from 1961 to 2015, as a share of normal. The 1960s were wet and 1983 was the driest year in every zone" loading="lazy"></a><figcaption><h3>Rainfall trends, Ghana, 1961–2015</h3>Data: Steve Ampofo, from GMet readings</figcaption></figure>
+    <figure class="soil"><a href="images/soil-moisture-drobonso.png" data-full="Soil moisture anomaly, Drobonso, Ashanti Region, 2007 to 2021"><img src="images/soil-moisture-drobonso.png" alt="Chart of surface soil moisture at Drobonso, Ghana, from 2007 to 2021, above and below average. Mostly dry from mid-2015 into 2017 and wet in 2018" loading="lazy"></a><figcaption><h3>Soil moisture, Drobonso, 2007–2021</h3>My 2022 chart. Data: Copernicus satellite</figcaption></figure>
   </div>
 </section>
 
