@@ -3,9 +3,11 @@
 <head>
 <meta charset="utf-8">
 <title>Francis Narteh Ocansey</title>
-<meta name="claude:search" content="Personal website of a water resources engineer in Accra, Ghana. Opens on a relief map of a river basin with its rivers drawn in, then a temperature chart, articles, land cover work, a map gallery, an about section and contact links. A portfolio in deep teal, ochre and orange.">
+<meta name="claude:search" content="Personal website of a water resources engineer in Accra, Ghana. Opens on a relief map of a river basin with its rivers drawn in, then a temperature chart, articles, land cover work, a map gallery, an about section, services and contact links. A portfolio in deep teal, ochre and orange.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Ing. Francis Narteh Ocansey, water resources engineer in Accra, Ghana. Climate data, flood modelling, water supply and mapping.">
+<meta name="description" content="Ing. Francis Narteh Ocansey, water resources engineer in Accra, Ghana. Water supply, flood modelling, dams, irrigation, mapping and climate data.">
+<link rel="canonical" href="https://fnocansey.github.io/">
+<link rel="preload" as="image" href="images/densu-relief.jpg" fetchpriority="high">
 <meta property="og:title" content="Ing. Francis Narteh Ocansey, water resources engineer">
 <meta property="og:description" content="Climate data, flood modelling, water supply and mapping from Accra, Ghana.">
 <meta property="og:type" content="website">
@@ -29,6 +31,7 @@ p{max-width:66ch}
 a{color:inherit;text-underline-offset:.2em}
 a:focus-visible,button:focus-visible,video:focus-visible{outline:3px solid var(--vest);outline-offset:3px}
 img,video,svg{display:block;max-width:100%}
+img{height:auto}
 .band{padding:clamp(52px,7vw,104px) max(5vw,20px,calc(50vw - 620px))}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;background:var(--ink);color:#fff;font-weight:650;text-decoration:none}
 .btn:hover{background:var(--sea)}
@@ -47,7 +50,7 @@ img,video,svg{display:block;max-width:100%}
 .hero nav a:hover{text-decoration:underline}
 .hello{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;justify-content:center;gap:24px;width:min(54%,700px);margin-left:max(5vw,20px,calc(50vw - 620px));padding:36px 0 72px}
 .hello h1{font-size:clamp(38px,4.9vw,70px)}
-.hello p{font-size:clamp(18px,1.6vw,21px);max-width:34ch;line-height:1.45}
+.hello p{font-size:clamp(18px,1.6vw,21px);max-width:40ch;line-height:1.45}
 .hello .btn{background:var(--vest);color:#1c0a00}.hello .btn:hover{background:#ff8a57}
 .hello .btn.line{background:none;color:#fff}
 .map{position:absolute;right:0;top:0;height:100%;width:min(52vw,1000px)}
@@ -76,7 +79,7 @@ img,video,svg{display:block;max-width:100%}
   <nav aria-label="Main"><a href="#climate">Climate</a><a href="#odaw">Odaw</a><a href="#maps">Maps</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
   <div class="hello">
     <h1>Ing. Francis Narteh Ocansey</h1>
-    <p>I'm a water resources engineer and geospatial data science enthusiast in Accra, Ghana.</p>
+    <p>Water resources engineer in Accra, Ghana. I design and manage infrastructure projects, model flood risk, and use maps and remote sensing to study our changing climate.</p>
     <div class="row"><a class="btn" href="#climate">See my work</a><a class="btn line" href="#contact">Get in touch</a></div>
   </div>
   <div class="map">
@@ -98,6 +101,7 @@ img,video,svg{display:block;max-width:100%}
   </div>
 </header>
 
+<main>
 <!-- ============ SKILLS ============ -->
 <style>
 #skills{background:var(--pale)}
@@ -112,7 +116,7 @@ img,video,svg{display:block;max-width:100%}
 <section class="band" id="skills">
   <h2>Skills</h2>
   <div class="do">
-    <div><h3>Water resources engineering</h3><ul><li>Water supply systems</li><li>Hydrogeology (boreholes)</li><li>Dams and irrigation</li><li>Urban drainage and SuDS</li><li>Contract administration (FIDIC)</li><li>Construction supervision</li></ul></div>
+    <div><h3>Water resources engineering</h3><ul><li>Project development</li><li>Water supply systems</li><li>Hydrogeology (boreholes)</li><li>Dams and irrigation</li><li>Urban drainage and SuDS</li><li>Contract administration (FIDIC)</li><li>Construction supervision</li></ul></div>
     <div><h3>Hydrology and flood modelling</h3><ul><li>2D hydrodynamic modelling</li><li>Rainfall–runoff modelling</li><li>Design storms and scenario analysis</li><li>Calibration and uncertainty analysis</li><li>Flood exposure and impact assessment</li></ul><p><strong>Tools:</strong> LISEM, HEC-RAS</p></div>
     <div><h3>GIS and remote sensing</h3><ul><li>Catchment delineation</li><li>Digital terrain analysis</li><li>Land cover classification</li><li>Change detection</li><li>Flood and risk mapping</li></ul><p><strong>Tools:</strong> QGIS, ArcGIS, Optical and SAR imagery, Machine learning</p></div>
     <div><h3>Climate data analysis</h3><ul><li>Quality control and gap correction</li><li>Climatology</li><li>Trend analysis</li><li>Data validation</li><li>Data visualisation</li></ul><p><strong>Tools:</strong> Python (pandas, Matplotlib), Anaconda, Jupyter, GitHub</p></div>
@@ -189,7 +193,7 @@ figcaption{font-size:15px}
       </ul>
       <p class="src">Faded bars are 2015. The classification has not been independently checked.</p>
     </div>
-    <a href="images/odaw-land-cover.png" data-full="Odaw basin land cover, 2015 and 2026"><img src="images/odaw-land-cover.png" alt="Two land cover maps of the Odaw basin, 2015 and 2026, showing urban land spreading north toward the Aburi ridge" loading="lazy"></a>
+    <a href="images/odaw-land-cover.png" data-full="Odaw basin land cover, 2015 and 2026"><img src="images/odaw-land-cover.png" width="2080" height="1953" alt="Two land cover maps of the Odaw basin, 2015 and 2026, showing urban land spreading north toward the Aburi ridge" loading="lazy"></a>
   </div>
 </section>
 
@@ -216,11 +220,33 @@ dialog button{font:inherit;min-height:46px;padding:0 20px;border:0;background:va
 <section class="band" id="maps">
   <h2>Maps and charts</h2>
   <div class="maps">
-    <figure class="tall"><a href="images/densu-basin.jpg" data-full="Densu basin and tributaries"><img src="images/densu-basin.jpg" alt="Relief map of the Densu basin with its tributaries and towns" loading="lazy"></a><figcaption><h3>Densu basin and tributaries</h3>Elevation from SRTM</figcaption></figure>
-    <figure><a href="images/hydrogeology.jpg" data-full="Hydrogeology, Central and Western Region"><img src="images/hydrogeology.jpg" alt="Map of geology, borehole yield and water quality in the Central and Western Regions" loading="lazy"></a><figcaption><h3>Hydrogeology, Central and Western Region</h3></figcaption></figure>
-    <figure><a href="images/monthly-mean.jpg" data-full="Monthly mean temperature, Ghana"><img src="images/monthly-mean.jpg" alt="Line chart of monthly mean temperature in Ghana, highest in March and lowest in August" loading="lazy"></a><figcaption><h3>Monthly mean temperature, Ghana</h3>From my 2021 article</figcaption></figure>
-    <figure><a href="images/rainfall-trends.png" data-full="Rainfall trends in Ghana, 1961 to 2015"><img src="images/rainfall-trends.png" alt="Yearly rainfall in four climate zones of Ghana from 1961 to 2015, as a share of normal. The 1960s were wet and 1983 was the driest year in every zone" loading="lazy"></a><figcaption><h3>Rainfall trends, Ghana, 1961–2015</h3>Data: Steve Ampofo, from GMet readings</figcaption></figure>
-    <figure class="soil"><a href="images/soil-moisture-drobonso.png" data-full="Soil moisture anomaly, Drobonso, Ashanti Region, 2007 to 2021"><img src="images/soil-moisture-drobonso.png" alt="Chart of surface soil moisture at Drobonso, Ghana, from 2007 to 2021, above and below average. Mostly dry from mid-2015 into 2017 and wet in 2018" loading="lazy"></a><figcaption><h3>Soil moisture, Drobonso, 2007–2021</h3>My 2022 chart. Data: Copernicus satellite</figcaption></figure>
+    <figure class="tall"><a href="images/densu-basin.jpg" data-full="Densu basin and tributaries"><img src="images/densu-basin.jpg" width="1227" height="1717" alt="Relief map of the Densu basin with its tributaries and towns" loading="lazy"></a><figcaption><h3>Densu basin and tributaries</h3>Elevation from SRTM</figcaption></figure>
+    <figure><a href="images/hydrogeology.jpg" data-full="Hydrogeology, Central and Western Region"><img src="images/hydrogeology.jpg" width="1123" height="793" alt="Map of geology, borehole yield and water quality in the Central and Western Regions" loading="lazy"></a><figcaption><h3>Hydrogeology, Central and Western Region</h3></figcaption></figure>
+    <figure><a href="images/monthly-mean.jpg" data-full="Monthly mean temperature, Ghana"><img src="images/monthly-mean.jpg" width="720" height="432" alt="Line chart of monthly mean temperature in Ghana, highest in March and lowest in August" loading="lazy"></a><figcaption><h3>Monthly mean temperature, Ghana</h3>From my 2021 article</figcaption></figure>
+    <figure><a href="images/rainfall-trends.png" data-full="Rainfall trends in Ghana, 1961 to 2015"><img src="images/rainfall-trends.png" width="1650" height="1140" alt="Yearly rainfall in four climate zones of Ghana from 1961 to 2015, as a share of normal. The 1960s were wet and 1983 was the driest year in every zone" loading="lazy"></a><figcaption><h3>Rainfall trends, Ghana, 1961–2015</h3>Data: Steve Ampofo, from GMet readings</figcaption></figure>
+    <figure class="soil"><a href="images/soil-moisture-drobonso.png" data-full="Soil moisture anomaly, Drobonso, Ashanti Region, 2007 to 2021"><img src="images/soil-moisture-drobonso.png" width="636" height="255" alt="Chart of surface soil moisture at Drobonso, Ghana, from 2007 to 2021, above and below average. Mostly dry from mid-2015 into 2017 and wet in 2018" loading="lazy"></a><figcaption><h3>Soil moisture, Drobonso, 2007–2021</h3>My 2022 chart. Data: Copernicus satellite</figcaption></figure>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<style>
+#projects{background:var(--ridge)}
+.jobs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;margin-top:32px}
+.jobs article{border-top:2px solid var(--ink);padding:20px 0 34px;display:flex;flex-direction:column;gap:8px}
+.jobs article:first-child{grid-column:1/-1}
+.jobs h3{font-size:22px;line-height:1.25}
+.jobs .when{font-weight:650}
+.jobs .who{margin-top:auto;padding-top:8px;font-size:16px}
+@media(max-width:760px){.jobs{grid-template-columns:1fr}}
+</style>
+<section class="band" id="projects">
+  <h2>Selected projects</h2>
+  <div class="jobs">
+    <article><p class="when">2019 and 2023</p><h3>Design of drainage and water supply masterplans, and water resources assessment</h3><p>New mixed-use sites on reclaimed mine land at Obuasi. I prepared the drainage masterplan with options and designed storm drains and culverts. I also assessed surface water and groundwater, and designed the water supply network.</p></article>
+    <article><p class="when">2019–2020</p><h3>Rehabilitation of ten dams, northern Ghana</h3><p>Dams repaired to give rural communities more reliable water as the climate changes. I ran the contract, reviewed the dam and irrigation designs, and managed construction with GIDA.</p><p class="who"><strong>Team Leader, contract administration</strong><br>UNDP, Adaptation Fund</p></article>
+    <article><p class="when">2011–2014</p><h3>Three-town water supply, Ashanti and Eastern Regions</h3><p>Kumawu, Konongo and Kwahu Ridge needed new treated water. I reviewed designs and supervised construction of two treatment plants producing 19,000 m³ and 15,800 m³ a day, about 90 km of pipelines, storage tanks and a 1,000,000 m³ reservoir. I also designed an 11 km extension of the Konongo water supply pipeline.</p><p class="who"><strong>Resident Engineer and Design Engineer</strong></p></article>
+    <article><p class="when">2009–2010</p><h3>Small towns water supply, Western and Central Regions</h3><p>Mechanised borehole systems for 39 towns. I supervised 380 km of pipelines, tanks and pumps, and trained the teams who run the systems.</p></article>
+    <article><p class="when">2007–2009</p><h3>Flood risk and sustainable drainage, Scotland</h3><p>Flood risk assessments and drainage design for sites in the Glasgow area. I modelled floods up to the 1 in 100 year event with MIKE software and designed storm drains and SuDS.</p><p class="who"><strong>Hydrologist and Hydraulic Modeller</strong></p></article>
   </div>
 </section>
 
@@ -235,10 +261,10 @@ dialog button{font:inherit;min-height:46px;padding:0 20px;border:0;background:va
 @media(max-width:760px){#about{grid-template-columns:1fr}#about figure{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:end;max-width:420px}#about figcaption{margin:0}}
 </style>
 <section class="band" id="about">
-  <figure><img src="images/portrait.jpg" alt="Francis Narteh Ocansey in a white hard hat and orange vest, in front of a wet rock face" loading="lazy"><figcaption>Photo: by a section of the famous Precambrian greenstone belt of Obuasi, the gold rocks, oozing out spring water, during a water resources site assessment for AGAG Ltd.</figcaption></figure>
+  <figure><img src="images/portrait.jpg" width="1300" height="941" alt="Francis Narteh Ocansey in a white hard hat and orange vest, in front of a wet rock face" loading="lazy"><figcaption>Photo: by a section of the famous Precambrian greenstone belt of Obuasi, the gold rocks, oozing out spring water, during a water resources site assessment for AGAG Ltd.</figcaption></figure>
   <div class="txt">
     <h2>Who I am</h2>
-    <p>I have worked in the design and construction supervision of water supply from groundwater and surface water, and of dams, irrigation and drainage, since 2002. I now add GIS, flood models and Python to that work, and share what I find about Ghana's climate and floods.</p>
+    <p>I have worked in water and sanitation since 2002. I design and supervise drainage and water supply projects, from both groundwater and surface water, and I have supervised the rehabilitation of dams and irrigation schemes. I now add GIS, flood models and Python to that work, and share what I find about Ghana's climate and floods.</p>
     <ul>
       <li>Member, Ghana Institution of Engineering</li>
       <li>MSc Water Resources, Lund University, Sweden</li>
@@ -247,6 +273,29 @@ dialog button{font:inherit;min-height:46px;padding:0 20px;border:0;background:va
     </ul>
   </div>
 </section>
+
+<!-- ============ HOW I CAN HELP ============ -->
+<style>
+#help{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:28px 56px;align-items:start}
+#help dl{margin:0;border-top:2px solid var(--ink)}
+#help dl div{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:4px 28px;padding:18px 0;border-bottom:1px solid #0a2a2f55}
+#help dt{font-size:19px;font-weight:700;line-height:1.35}
+#help dd{margin:0}
+#help .ask{margin-top:18px}
+@media(max-width:860px){#help{grid-template-columns:1fr}}
+@media(max-width:560px){#help dl div{grid-template-columns:1fr}}
+</style>
+<section class="band" id="help">
+  <div><h2>How I can help</h2><p class="ask">Have a project in mind? Send me the location and what you need.</p></div>
+  <dl>
+    <div><dt>Water supply</dt><dd>Design and supervision of boreholes, small-town systems, pipelines and treatment plants</dd></div>
+    <div><dt>Flood and drainage studies</dt><dd>Flood modelling, drainage design, and maps of the people and buildings at risk</dd></div>
+    <div><dt>Dams and irrigation</dt><dd>Rehabilitation and construction supervision</dd></div>
+    <div><dt>Maps and climate data</dt><dd>Catchment and land cover mapping, rainfall and temperature analysis</dd></div>
+    <div><dt>Contract supervision</dt><dd>Site supervision and contract administration under FIDIC</dd></div>
+  </dl>
+</section>
+</main>
 
 <!-- ============ CONTACT ============ -->
 <style>
